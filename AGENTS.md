@@ -109,3 +109,7 @@ Before presenting work that may affect people as ready for human consideration, 
 - [ ] Decisions, safeguards, residual risks, actions, and review timing are documented where a decision has been made.
 
 A “no,” “unknown,” or conflicting material answer means the work MUST NOT be represented as approved or complete. State what remains unresolved, take no unauthorised consequential or external action, and seek the appropriate human decision. This checklist supports review; it is not an approval, compliance test, or enforcement mechanism.
+
+## Agentic experience
+
+For agent memory, inferred preferences, disclosure and effects on other people, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Identify what information is needed, who can access or correct it, and whether people can choose support and use it privately. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
