@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Data_Ethics_and_Disability",
+  "source_revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+  "source_count": 3,
+  "selection": "Three substantive ethics, inclusive participation and assistive-technology data-flow guides. The customer research framework is a pinned prompt-only dependency, excluded from searchable guidance; AGENTS is operating guidance rather than independent evidence.",
+  "sources": [
+    {
+      "id": "DED-S001",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "kind": "markdown",
+      "authority": "Double FW ethical and operational guidance; not law, clearance, validated scoring or actual personal records",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "No permission to collect, link, disclose, infer protected traits, train on personal data or make consequential decisions. Separate observed behaviour, supplier claim, participant account, hypothesis and approval."
+      },
+      "git_blob": "352bf43a2d34fe620be8c2852fe6d1f128df0be7"
+    },
+    {
+      "id": "DED-S002",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "kind": "markdown",
+      "authority": "Double FW ethical and operational guidance; not law, clearance, validated scoring or actual personal records",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "No permission to collect, link, disclose, infer protected traits, train on personal data or make consequential decisions. Separate observed behaviour, supplier claim, participant account, hypothesis and approval.",
+        "reference_date": "6 November 2026; proposed research approach, not participant findings."
+      },
+      "git_blob": "8ed4f412c00699f2f85522c3434181bbab56fa0c"
+    },
+    {
+      "id": "DED-S003",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "kind": "markdown",
+      "authority": "Double FW ethical and operational guidance; not law, clearance, validated scoring or actual personal records",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "No permission to collect, link, disclose, infer protected traits, train on personal data or make consequential decisions. Separate observed behaviour, supplier claim, participant account, hypothesis and approval.",
+        "reference_date": "Research checked 6 November 2026; verify actual feature, version, context and recipients; no current legal or supplier assertion."
+      },
+      "git_blob": "ad709c9bfb8a97e2dd0ac0f0e1500680734513e0"
+    }
+  ],
+  "dependency_blobs": {
+    "CUSTOMER RESEARCH FRAMEWORK.md": "2dea42d0df12f66d15af2b9900d98178cf1ae13f"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}

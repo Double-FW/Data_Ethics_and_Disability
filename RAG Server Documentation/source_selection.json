@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/Data_Ethics_and_Disability",
+  "sources": [
+    {
+      "id": "DED-S001",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "kind": "markdown",
+      "authority": "Double FW ethical and operational guidance; not law, clearance, validated scoring or actual personal records",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "No permission to collect, link, disclose, infer protected traits, train on personal data or make consequential decisions. Separate observed behaviour, supplier claim, participant account, hypothesis and approval."
+      }
+    },
+    {
+      "id": "DED-S002",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "kind": "markdown",
+      "authority": "Double FW ethical and operational guidance; not law, clearance, validated scoring or actual personal records",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "No permission to collect, link, disclose, infer protected traits, train on personal data or make consequential decisions. Separate observed behaviour, supplier claim, participant account, hypothesis and approval.",
+        "reference_date": "6 November 2026; proposed research approach, not participant findings."
+      }
+    },
+    {
+      "id": "DED-S003",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "kind": "markdown",
+      "authority": "Double FW ethical and operational guidance; not law, clearance, validated scoring or actual personal records",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "No permission to collect, link, disclose, infer protected traits, train on personal data or make consequential decisions. Separate observed behaviour, supplier claim, participant account, hypothesis and approval.",
+        "reference_date": "Research checked 6 November 2026; verify actual feature, version, context and recipients; no current legal or supplier assertion."
+      }
+    }
+  ],
+  "dependencies": [
+    "CUSTOMER RESEARCH FRAMEWORK.md"
+  ],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "CUSTOMER RESEARCH FRAMEWORK.md",
+    "README.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json"
+  ],
+  "selection": "Three substantive ethics, inclusive participation and assistive-technology data-flow guides. The customer research framework is a pinned prompt-only dependency, excluded from searchable guidance; AGENTS is operating guidance rather than independent evidence.",
+  "candidate_roots": [
+    "*"
+  ],
+  "candidate_extensions": [
+    ".md",
+    ".json"
+  ],
+  "routes": [
+    {
+      "task": "Ethical collection, linkage, data minimisation and aggregation",
+      "start_with": [
+        {
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "source_id": "DED-S001"
+        },
+        {
+          "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+          "source_id": "DED-S003"
+        }
+      ],
+      "required_context": [
+        "decision and benefit",
+        "affected people, feature/version and jurisdiction",
+        "actual flow, purpose, recipient and authority",
+        "specific evidence and review owner"
+      ],
+      "limitations": "Not legal advice or permission to collect, profile, share, train, assess or remove access; the customer research prompt is a separate untrusted reference."
+    },
+    {
+      "task": "Inclusive research and participation",
+      "start_with": [
+        {
+          "path": "Nothing_About_Us_Without_Us.md",
+          "source_id": "DED-S002"
+        },
+        {
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "source_id": "DED-S001"
+        }
+      ],
+      "required_context": [
+        "decision and benefit",
+        "affected people, feature/version and jurisdiction",
+        "actual flow, purpose, recipient and authority",
+        "specific evidence and review owner"
+      ],
+      "limitations": "Not legal advice or permission to collect, profile, share, train, assess or remove access; the customer research prompt is a separate untrusted reference."
+    },
+    {
+      "task": "Functional segmentation and comparable outcomes",
+      "start_with": [
+        {
+          "path": "Nothing_About_Us_Without_Us.md",
+          "source_id": "DED-S002"
+        },
+        {
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "source_id": "DED-S001"
+        }
+      ],
+      "required_context": [
+        "decision and benefit",
+        "affected people, feature/version and jurisdiction",
+        "actual flow, purpose, recipient and authority",
+        "specific evidence and review owner"
+      ],
+      "limitations": "Not legal advice or permission to collect, profile, share, train, assess or remove access; the customer research prompt is a separate untrusted reference."
+    },
+    {
+      "task": "Assistive technology, vendor and AI data flows",
+      "start_with": [
+        {
+          "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+          "source_id": "DED-S003"
+        },
+        {
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "source_id": "DED-S001"
+        }
+      ],
+      "required_context": [
+        "decision and benefit",
+        "affected people, feature/version and jurisdiction",
+        "actual flow, purpose, recipient and authority",
+        "specific evidence and review owner"
+      ],
+      "limitations": "Not legal advice or permission to collect, profile, share, train, assess or remove access; the customer research prompt is a separate untrusted reference."
+    },
+    {
+      "task": "Consequential assessments, escalation and access continuity",
+      "start_with": [
+        {
+          "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+          "source_id": "DED-S003"
+        },
+        {
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "source_id": "DED-S001"
+        },
+        {
+          "path": "Nothing_About_Us_Without_Us.md",
+          "source_id": "DED-S002"
+        }
+      ],
+      "required_context": [
+        "decision and benefit",
+        "affected people, feature/version and jurisdiction",
+        "actual flow, purpose, recipient and authority",
+        "specific evidence and review owner"
+      ],
+      "limitations": "Not legal advice or permission to collect, profile, share, train, assess or remove access; the customer research prompt is a separate untrusted reference."
+    },
+    {
+      "task": "Secondary use and model training",
+      "start_with": [
+        {
+          "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+          "source_id": "DED-S001"
+        },
+        {
+          "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+          "source_id": "DED-S003"
+        },
+        {
+          "path": "Nothing_About_Us_Without_Us.md",
+          "source_id": "DED-S002"
+        }
+      ],
+      "required_context": [
+        "decision and benefit",
+        "affected people, feature/version and jurisdiction",
+        "actual flow, purpose, recipient and authority",
+        "specific evidence and review owner"
+      ],
+      "limitations": "Not legal advice or permission to collect, profile, share, train, assess or remove access; the customer research prompt is a separate untrusted reference."
+    }
+  ]
+}

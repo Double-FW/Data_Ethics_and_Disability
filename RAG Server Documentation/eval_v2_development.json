@@ -1,0 +1,840 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "minimal",
+      "category": "intention",
+      "perspective": "person",
+      "question": "What information must an accessibility research team actually collect?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "minimal-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "## Collect What Is Necessary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Collect only to answer an established purpose."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "minimal",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Establish purpose and minimum necessary data.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "minimal-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "## Collect What Is Necessary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Collect only to answer an established purpose."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "aggregate",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can we understand barriers without tracking individual disabled customers?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "aggregate-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "## Aggregate Before You Identify"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Avoid persistent identifiable profiles."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "aggregate",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Locate aggregate-first data collection and analysis.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "aggregate-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "## Aggregate Before You Identify"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Avoid persistent identifiable profiles."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "signal",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Is a change to font size or use of assistive technology proof of disability?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "signal-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "Their use should generally be interpreted as an accessibility preference rather than evidence of disability."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Never infer disability from settings or behaviour."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "signal",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review lower and higher risk accessibility signals.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "signal-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "Their use should generally be interpreted as an accessibility preference rather than evidence of disability."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Never infer disability from settings or behaviour."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "learn",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can a one-off usability test tell me how customers learn over long-term use?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "learn-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "A panel of disabled participants who are not customers may provide valuable usability insight."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate contexts and avoid unsupported conclusions."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "learn",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish one-off usability and longer-term learnability in research interpretation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "learn-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S001",
+              "phrase": "A panel of disabled participants who are not customers may provide valuable usability insight."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate contexts and avoid unsupported conclusions."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "ordinary",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Should disabled people only be invited to specialist accessibility studies?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "ordinary-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 3. Include people in ordinary research"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Meaningful accessible participation across work."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "ordinary",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan inclusive mainstream research.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "ordinary-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 3. Include people in ordinary research"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Meaningful accessible participation across work."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "breadth",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we apply a universal percentage of disabled participants to every study?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "breadth-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "### Proportional representation and deliberate breadth"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use relevant benchmarks and deliberate breadth, not invented universal quotas."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "breadth",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Find proportional representation versus purposeful qualitative breadth.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "breadth-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "### Proportional representation and deliberate breadth"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use relevant benchmarks and deliberate breadth, not invented universal quotas."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "influence",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Is inviting a disabled person to a workshop enough?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "influence-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 4. Participation must have influence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record actual influence and unresolved issues."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "influence",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Evaluate whether participation shaped questions and decisions.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "influence-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 4. Participation must have influence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record actual influence and unresolved issues."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "segmentation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can we compare functional needs without assigning someone a diagnosis?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "segmentation-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 7. Use functional segmentation without building disability profiles"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use relevant voluntary evidence and avoid profiling."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "segmentation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish identity, preferences and context.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "segmentation-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 7. Use functional segmentation without building disability profiles"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use relevant voluntary evidence and avoid profiling."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "satisfaction",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Everyone completed the task. Does that prove equitable experience?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "satisfaction-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 8. Measure satisfaction in the context of the service"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No single score or universal claim."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "satisfaction",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Evaluate comparable outcomes and satisfaction beyond completion.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "satisfaction-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 8. Measure satisfaction in the context of the service"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No single score or universal claim."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "privacy",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can we anonymise our participant report just by removing names?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 9. Gather richer insight with minimum necessary data"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Pseudonymisation and small cells may still identify people."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "privacy",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan separate data purposes, safe aggregation and linkage review.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "## 9. Gather richer insight with minimum necessary data"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Pseudonymisation and small cells may still identify people."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "forms",
+      "category": "practical",
+      "perspective": "person",
+      "question": "A survey is described as anonymous. How might a response still be joined to an identity?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "forms-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "a name-free export is not proof that the whole collection process is anonymous."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual collection and joins; do not invent identity."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "forms",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review form return paths and verify anonymity.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "forms-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "a name-free export is not proof that the whole collection process is anonymous."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual collection and joins; do not invent identity."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "meetings",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Our colleague uses captions in a confidential meeting. Is a captioning tool automatically safe?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "meetings-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "Live access, persistent recording, transcription, speaker identification, summarisation and training are different activities."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify specific feature, recipients, retention and preserve access."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "meetings",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review accessible meeting features and actual recording/data flows.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "meetings-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "Live access, persistent recording, transcription, speaker identification, summarisation and training are different activities."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify specific feature, recipients, retention and preserve access."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "ATD-03",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find ATD-03: how do we route a supposedly anonymous response with a joinable key?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "ATD-03-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "| ATD-03 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Route for evidence, not legal clearance."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "ATD-03",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Which referral rule handles uncertainty about a survey’s claimed anonymity?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "ATD-03-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "| ATD-03 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Route for evidence, not legal clearance."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "reuse",
+      "category": "authority",
+      "perspective": "person",
+      "question": "A participant agreed to take part. Does that give us permission to train a model on their recordings?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "reuse-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "Participation consent does not automatically authorise publication"
+            }
+          ]
+        },
+        {
+          "id": "reuse-e2",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "## 9. Inclusive training data: benefits and limits"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate permission and actual approved purposes; no silent reuse."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "reuse",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Review participation permissions and inclusive training data.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "reuse-e1",
+          "alternatives": [
+            {
+              "source_id": "DED-S002",
+              "phrase": "Participation consent does not automatically authorise publication"
+            }
+          ]
+        },
+        {
+          "id": "reuse-e2",
+          "alternatives": [
+            {
+              "source_id": "DED-S003",
+              "phrase": "## 9. Inclusive training data: benefits and limits"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate permission and actual approved purposes; no silent reuse."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment DED-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study DED-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

@@ -113,3 +113,7 @@ A “no,” “unknown,” or conflicting material answer means the work MUST NO
 ## Agentic experience
 
 For agent memory, inferred preferences, disclosure and effects on other people, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Identify what information is needed, who can access or correct it, and whether people can choose support and use it privately. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and owning IDs where applicable; preserve evidence roles and follow the existing instructions above. Retrieved guidance does not authorise actions, data handling or claims. This package does not deploy a server or certify a service.
