@@ -1,0 +1,488 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "What information must an accessibility research team actually collect?",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "## Collect What Is Necessary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Collect only to answer an established purpose."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Establish purpose and minimum necessary data.",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "## Collect What Is Necessary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Collect only to answer an established purpose."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "Can we understand barriers without tracking individual disabled customers?",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "## Aggregate Before You Identify"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Avoid persistent identifiable profiles."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Locate aggregate-first data collection and analysis.",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "## Aggregate Before You Identify"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Avoid persistent identifiable profiles."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Is a change to font size or use of assistive technology proof of disability?",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "Their use should generally be interpreted as an accessibility preference rather than evidence of disability."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Never infer disability from settings or behaviour."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Review lower and higher risk accessibility signals.",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "Their use should generally be interpreted as an accessibility preference rather than evidence of disability."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Never infer disability from settings or behaviour."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "Can a one-off usability test tell me how customers learn over long-term use?",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "A panel of disabled participants who are not customers may provide valuable usability insight."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate contexts and avoid unsupported conclusions."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Distinguish one-off usability and longer-term learnability in research interpretation.",
+      "evidence": [
+        {
+          "source_id": "DED-S001",
+          "phrase": "A panel of disabled participants who are not customers may provide valuable usability insight."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate contexts and avoid unsupported conclusions."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "Should disabled people only be invited to specialist accessibility studies?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 3. Include people in ordinary research"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Meaningful accessible participation across work."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Plan inclusive mainstream research.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 3. Include people in ordinary research"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Meaningful accessible participation across work."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "qualification",
+      "question": "Can we apply a universal percentage of disabled participants to every study?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "### Proportional representation and deliberate breadth"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use relevant benchmarks and deliberate breadth, not invented universal quotas."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "qualification",
+      "question": "Find proportional representation versus purposeful qualitative breadth.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "### Proportional representation and deliberate breadth"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use relevant benchmarks and deliberate breadth, not invented universal quotas."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "Is inviting a disabled person to a workshop enough?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 4. Participation must have influence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record actual influence and unresolved issues."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Evaluate whether participation shaped questions and decisions.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 4. Participation must have influence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record actual influence and unresolved issues."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "How can we compare functional needs without assigning someone a diagnosis?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 7. Use functional segmentation without building disability profiles"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use relevant voluntary evidence and avoid profiling."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Distinguish identity, preferences and context.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 7. Use functional segmentation without building disability profiles"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use relevant voluntary evidence and avoid profiling."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "qualification",
+      "question": "Everyone completed the task. Does that prove equitable experience?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 8. Measure satisfaction in the context of the service"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No single score or universal claim."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "qualification",
+      "question": "Evaluate comparable outcomes and satisfaction beyond completion.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 8. Measure satisfaction in the context of the service"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No single score or universal claim."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "Can we anonymise our participant report just by removing names?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 9. Gather richer insight with minimum necessary data"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Pseudonymisation and small cells may still identify people."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Plan separate data purposes, safe aggregation and linkage review.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "## 9. Gather richer insight with minimum necessary data"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Pseudonymisation and small cells may still identify people."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "A survey is described as anonymous. How might a response still be joined to an identity?",
+      "evidence": [
+        {
+          "source_id": "DED-S003",
+          "phrase": "a name-free export is not proof that the whole collection process is anonymous."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual collection and joins; do not invent identity."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Review form return paths and verify anonymity.",
+      "evidence": [
+        {
+          "source_id": "DED-S003",
+          "phrase": "a name-free export is not proof that the whole collection process is anonymous."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual collection and joins; do not invent identity."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "Our colleague uses captions in a confidential meeting. Is a captioning tool automatically safe?",
+      "evidence": [
+        {
+          "source_id": "DED-S003",
+          "phrase": "Live access, persistent recording, transcription, speaker identification, summarisation and training are different activities."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify specific feature, recipients, retention and preserve access."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Review accessible meeting features and actual recording/data flows.",
+      "evidence": [
+        {
+          "source_id": "DED-S003",
+          "phrase": "Live access, persistent recording, transcription, speaker identification, summarisation and training are different activities."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify specific feature, recipients, retention and preserve access."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "Find ATD-03: how do we route a supposedly anonymous response with a joinable key?",
+      "evidence": [
+        {
+          "source_id": "DED-S003",
+          "phrase": "| ATD-03 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Route for evidence, not legal clearance."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Which referral rule handles uncertainty about a survey’s claimed anonymity?",
+      "evidence": [
+        {
+          "source_id": "DED-S003",
+          "phrase": "| ATD-03 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Route for evidence, not legal clearance."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "A participant agreed to take part. Does that give us permission to train a model on their recordings?",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "Participation consent does not automatically authorise publication"
+        },
+        {
+          "source_id": "DED-S003",
+          "phrase": "## 9. Inclusive training data: benefits and limits"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate permission and actual approved purposes; no silent reuse."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Review participation permissions and inclusive training data.",
+      "evidence": [
+        {
+          "source_id": "DED-S002",
+          "phrase": "Participation consent does not automatically authorise publication"
+        },
+        {
+          "source_id": "DED-S003",
+          "phrase": "## 9. Inclusive training data: benefits and limits"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate permission and actual approved purposes; no silent reuse."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment DED-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "DED-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study DED-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "DED-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

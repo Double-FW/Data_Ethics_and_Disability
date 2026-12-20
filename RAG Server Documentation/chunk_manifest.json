@@ -1,0 +1,118 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Data_Ethics_and_Disability",
+  "source_revision": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 94,
+  "source_count": 3,
+  "char_count": {
+    "min": 25,
+    "median": 534,
+    "max": 6295
+  },
+  "chunks_below_min": 38,
+  "chunks_above_max": 2,
+  "sources_without_frontmatter": 3,
+  "frontmatter_keys_seen": [],
+  "frontmatter_keys_carried_verbatim_only": [],
+  "routing_rows": 6,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "DED-S001",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "chunks": 36,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Ethical and Inclusive Use of Data Relating to Disabled People",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "DED-S002",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "chunks": 16,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Nothing About Us Without Us",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "DED-S003",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "chunks": 42,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Assistive Technology, Data Gathering and Return Paths",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "06365449c1db6d0efc65d8b70f3de589e4e01a0f3c626d8eba9366564824f9ec",
+      "bytes": 343680,
+      "records": 94
+    }
+  ],
+  "corpus_sha256": "06365449c1db6d0efc65d8b70f3de589e4e01a0f3c626d8eba9366564824f9ec"
+}
