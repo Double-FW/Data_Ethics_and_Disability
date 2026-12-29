@@ -1,0 +1,493 @@
+{
+  "title": "Data ethics and disability: practice and safeguard catalogue",
+  "intro": "This review-only practice catalogue routes to the four existing guides. Read the [agent instructions](../AGENTS.md), especially authority, heightened safeguards and stop/escalate, alongside every relevant section. Source practices, referral triggers and illustrative extraction templates have different roles. No row authorises collecting or processing data, profiling people, external transfer, model training, consequential decisions or legal clearance. Never infer disability from access signals. The existing 16 ATD referral rules stay in their owning matrix rather than being copied here.",
+  "rows": [
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "1. Nothing About Us Without Us",
+      "label": "1. Nothing About Us Without Us",
+      "description": "Involve disabled people in decisions about barriers, experiences and outcomes.",
+      "evidence": "Record participation, influence, missing perspectives and response."
+    },
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "2. Equivalence Above Everything",
+      "label": "2. Equivalence Above Everything",
+      "description": "Preserve comparable functional, informational and emotional experience without sacrificing privacy, autonomy or dignity.",
+      "evidence": "Assess actual outcomes and privacy trade-offs separately."
+    },
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "3. Dignity Is an Accessibility Requirement",
+      "label": "3. Dignity Is an Accessibility Requirement",
+      "description": "Assess whether access protects dignity, independence and freedom from stigma or unnecessary disclosure.",
+      "evidence": "Seek voluntary accounts and observed outcomes, not inferred feelings."
+    },
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Accessibility Evidence Should Never Come From A Single Group",
+      "label": "Accessibility Evidence Should Never Come From A Single Group",
+      "description": "Include diverse relevant needs and contexts rather than generalising one group’s experience.",
+      "evidence": "Record study coverage, contrasting findings and limits."
+    },
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Data and the European Accessibility Act",
+      "label": "Data and the European Accessibility Act",
+      "description": "Consider accessibility evidence alongside the applicable scope and obligations.",
+      "evidence": "Route applicability and legal conclusions to qualified human review; guidance is not legal clearance."
+    },
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Disability Must Never Become a Justification for Surveillance",
+      "label": "Disability Must Never Become a Justification for Surveillance",
+      "description": "Do not turn accessible interaction into justification for additional monitoring.",
+      "evidence": "Check less intrusive alternatives and the stated purpose; do not infer disability."
+    },
+    {
+      "group": "Ethical principles and decision boundaries",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Governance Principles",
+      "label": "Governance Principles",
+      "description": "Establish the purpose, benefit, alternatives, dignity and accountability before collecting data.",
+      "evidence": "Record the authorised owner, evidence and review decision."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Collect What Is Necessary",
+      "label": "Collect What Is Necessary",
+      "description": "Define the purpose and collect only information needed to improve the experience.",
+      "evidence": "Document necessity and alternatives before collection."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Appropriate",
+      "label": "Appropriate",
+      "description": "Consider the source’s example accessibility measures only where purpose and safeguards justify them.",
+      "evidence": "No list of example measures authorises individual tracking."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Potentially Problematic",
+      "label": "Potentially Problematic",
+      "description": "Recognise risks from persistent profiling, inferred conditions and cross-service identification.",
+      "evidence": "Escalate intrusive proposals and use aggregate or less intrusive evidence."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Aggregate Before You Identify",
+      "label": "Aggregate Before You Identify",
+      "description": "Prefer aggregate evidence and remove unnecessary individual identifiers.",
+      "evidence": "Evaluate linkage, small groups and re-identification risk; aggregation alone is not proof of anonymity."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Off-Estate Collection and Privacy-Preserving Analytics",
+      "label": "Off-Estate Collection and Privacy-Preserving Analytics",
+      "description": "Assess data collection beyond the organisation’s own service boundary.",
+      "evidence": "Identify actual recipients, purpose, access and retention before approving any flow."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Not All Accessibility Signals Are Equal",
+      "label": "Not All Accessibility Signals Are Equal",
+      "description": "Distinguish low-risk aggregated signals from identifying or intrusive observations.",
+      "evidence": "Assistive-technology use and behavioural cues are not proof of disability."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Customers",
+      "label": "Customers",
+      "description": "Distinguish service use from agreed research participation.",
+      "evidence": "Do not make access conditional on optional data gathering."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Research Participants",
+      "label": "Research Participants",
+      "description": "Treat research participation as a defined purpose with meaningful choice.",
+      "evidence": "Record appropriate permissions, limits and withdrawal arrangements."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Usability Versus Learnability",
+      "label": "Usability Versus Learnability",
+      "description": "Investigate the difference between immediate task use and learning over time.",
+      "evidence": "Use appropriate tasks and actual study evidence rather than inferring capability."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Situational Factors",
+      "label": "Situational Factors",
+      "description": "Understand access needs as dependent on circumstances as well as characteristics.",
+      "evidence": "Use context-based research rather than diagnostic profiles."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Environmental Factors",
+      "label": "Environmental Factors",
+      "description": "Consider conditions such as location, noise and available technology.",
+      "evidence": "Evaluate the relevant environment without unnecessary individual data."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Social Factors",
+      "label": "Social Factors",
+      "description": "Consider social context, support, confidence and stigma.",
+      "evidence": "Seek participant accounts and preserve differences."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Emerging Technology Factors",
+      "label": "Emerging Technology Factors",
+      "description": "Investigate changing technical and interaction contexts.",
+      "evidence": "Verify actual capability and scope rather than assuming access or privacy."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Ethical Uses",
+      "label": "Ethical Uses",
+      "description": "Evaluate proposed AI reuse against transparency, permissions and non-identifying evidence.",
+      "evidence": "Separate research permission from training or onward-sharing permission."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Unethical Uses",
+      "label": "Unethical Uses",
+      "description": "Recognise involuntary data extraction through access features or private content.",
+      "evidence": "Do not collect real sensitive screens or access signals to test a risk."
+    },
+    {
+      "group": "Data collection, signals and responsible reuse",
+      "path": "Ethical and Inclusive Use of Data Relating to Disabled People.md",
+      "heading": "Transparency and Data Sharing",
+      "label": "Transparency and Data Sharing",
+      "description": "Share reviewed learning and methods rather than identity or raw profiles.",
+      "evidence": "Confirm rights, privacy and suitable aggregation before sharing."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "1. Start with accumulated knowledge, then involve the people affected",
+      "label": "1. Start with accumulated knowledge, then involve the people affected",
+      "description": "Use existing knowledge to inform questions and involve affected people in decisions.",
+      "evidence": "Separate source knowledge from current observations."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "2. How this guidance fits the repository",
+      "label": "2. How this guidance fits the repository",
+      "description": "Choose the research, ethical and operational guidance appropriate to the task.",
+      "evidence": "Use the owning sources together and preserve their boundaries."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "3. Include people in ordinary research",
+      "label": "3. Include people in ordinary research",
+      "description": "Include disabled people in mainstream studies with proportional coverage and deliberate breadth.",
+      "evidence": "Document recruitment criteria, access arrangements and gaps."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "4. Participation must have influence",
+      "label": "4. Participation must have influence",
+      "description": "Give participants meaningful opportunities to affect decisions, not token consultation.",
+      "evidence": "Record how feedback influenced decisions or why it did not."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "5. Lived experience can reveal wider design opportunities",
+      "label": "5. Lived experience can reveal wider design opportunities",
+      "description": "Use real experiences to identify and investigate barriers and design opportunities.",
+      "evidence": "Do not assume observations generalise universally."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "6. Understand capability, capacity and context together",
+      "label": "6. Understand capability, capacity and context together",
+      "description": "Consider changing circumstances and actual task demands.",
+      "evidence": "Keep the person’s context and chosen access methods with observations."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "7. Use functional segmentation without building disability profiles",
+      "label": "7. Use functional segmentation without building disability profiles",
+      "description": "Investigate relevant functional needs and outcomes without inferring diagnoses.",
+      "evidence": "Use proportionate aggregate evidence; do not classify individuals from proxies."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "8. Measure satisfaction in the context of the service",
+      "label": "8. Measure satisfaction in the context of the service",
+      "description": "Distinguish satisfaction, practical outcomes and actual accessibility.",
+      "evidence": "Record question, context and limitations; favourable ratings do not erase barriers."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "9. Gather richer insight with minimum necessary data",
+      "label": "9. Gather richer insight with minimum necessary data",
+      "description": "Design evidence collection that answers meaningful questions without intrusive data.",
+      "evidence": "Confirm necessity, permissions and privacy safeguards."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "10. Turn inclusive evidence into evolving guidance",
+      "label": "10. Turn inclusive evidence into evolving guidance",
+      "description": "Connect real findings to reviewed changes, feedback and learning.",
+      "evidence": "Keep recorded observations, interpretations and proposed changes distinct."
+    },
+    {
+      "group": "Inclusive research and participation",
+      "path": "Nothing_About_Us_Without_Us.md",
+      "heading": "11. Project review checklist",
+      "label": "11. Project review checklist",
+      "description": "Confirm scope, participation, evidence and governance before adopting a research plan.",
+      "evidence": "Use the source checklist as preparation, not completed assurance."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "1. What a return path means",
+      "label": "1. What a return path means",
+      "description": "Map flows from interaction or access technology to other systems or recipients.",
+      "evidence": "Identify actual endpoints, purpose, processing, retention and reuse."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "2. Third-party JavaScript, overlays and embedded accessibility tools",
+      "label": "2. Third-party JavaScript, overlays and embedded accessibility tools",
+      "description": "Review the collection and onward transmission of embedded services.",
+      "evidence": "Distinguish claimed versus verified flows; preserve effective access."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "3. Online forms: identity can enter through several routes",
+      "label": "3. Online forms: identity can enter through several routes",
+      "description": "Investigate identifiers and joins across collection routes.",
+      "evidence": "Review possible re-identification, including apparently anonymous forms."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "4. Behaviour tracking, condition inference and profiling",
+      "label": "4. Behaviour tracking, condition inference and profiling",
+      "description": "Recognise when signals are being used to infer conditions or build profiles.",
+      "evidence": "Do not infer disability or health from proxies; route for specialist review."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "5. Psychometrics and assessments that exclude relevant populations",
+      "label": "5. Psychometrics and assessments that exclude relevant populations",
+      "description": "Check the relevance and accessibility of consequential assessments.",
+      "evidence": "Require qualified review of purpose, population and limitations; no unvalidated score or automated decision."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "6. Desktop assistive technology, screen access and remote AI",
+      "label": "6. Desktop assistive technology, screen access and remote AI",
+      "description": "Review capture, transmission and retention in assistive and AI-enabled tools.",
+      "evidence": "Use synthetic authorised test material, not private screens."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "7. Meeting note takers, recorders, captions and summaries",
+      "label": "7. Meeting note takers, recorders, captions and summaries",
+      "description": "Review recording, processing, reuse and participation in meetings.",
+      "evidence": "Establish context, permission, recipients and access continuity; no covert capture."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "8. Smart glasses and environmental recording",
+      "label": "8. Smart glasses and environmental recording",
+      "description": "Review capture of people and surroundings, including bystanders.",
+      "evidence": "Check meaningful notice, safeguarding and permitted scope."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "9. Inclusive training data: benefits and limits",
+      "label": "9. Inclusive training data: benefits and limits",
+      "description": "Investigate appropriate reuse of inclusive research without converting access needs into surveillance.",
+      "evidence": "Require explicit reuse authority, representativeness and privacy review."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "10. Other issues programmes should include",
+      "label": "10. Other issues programmes should include",
+      "description": "Identify related data-flow and access dependencies beyond common tools.",
+      "evidence": "Record scope and unresolved evidence; do not assume a vendor label proves safety."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "11. A practical review workflow",
+      "label": "11. A practical review workflow",
+      "description": "Record benefit, map flows, gather safe evidence, refer concerns, preserve access and reassess.",
+      "evidence": "Follow the six linked workflow steps; retain the actual receiving owner and decision."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "12. Referral matrix for people and automated systems",
+      "label": "12. Referral matrix for people and automated systems",
+      "description": "Route the existing ATD-01–ATD-16 observable or declared triggers to appropriate review.",
+      "evidence": "Keep exact rule IDs and review status in the source matrix; missing evidence is neither a pass nor legal finding."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "13. Questions to put to suppliers",
+      "label": "13. Questions to put to suppliers",
+      "description": "Clarify actual feature, configuration, data handling and control boundaries.",
+      "evidence": "Distinguish supplier claims, contracts and verified behaviour."
+    },
+    {
+      "group": "Assistive technology and data-flow review",
+      "path": "Assistive_Technology_Data_Flows_Risks_and_Review.md",
+      "heading": "14. Source register and evidence limits",
+      "label": "14. Source register and evidence limits",
+      "description": "Use source records to qualify the review’s scope.",
+      "evidence": "Verify current feature behaviour in authorised work; do not assume availability or legal approval."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "CUSTOMER IDENTIFICATION",
+      "label": "CUSTOMER IDENTIFICATION",
+      "description": "Identify source-supported customer or stakeholder types and goals.",
+      "evidence": "Describe roles and groups, not named individuals or inferred disability."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "PERSONA EXTRACTION",
+      "label": "PERSONA EXTRACTION",
+      "description": "Use source-supported role and task descriptions to explore research questions.",
+      "evidence": "Implied personas are hypotheses; do not infer sensitive traits, fabricate participant evidence or build persistent profiles."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "JOBS TO BE DONE (JTBD)",
+      "label": "JOBS TO BE DONE (JTBD)",
+      "description": "Describe actual or hypothesised jobs, motivations and desired outcomes.",
+      "evidence": "Keep evidence and hypotheses separate; confirm with relevant people."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "CUSTOMER JOURNEY MAPPING",
+      "label": "CUSTOMER JOURNEY MAPPING",
+      "description": "Map tasks, decisions, barriers and opportunities across the journey.",
+      "evidence": "Distinguish actual observed routes from illustrative stages."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "DECISION FRAMEWORK ANALYSIS",
+      "label": "DECISION FRAMEWORK ANALYSIS",
+      "description": "Identify decision criteria and approval arrangements in the supplied material.",
+      "evidence": "Do not infer delegated authority or make consequential decisions."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "PAIN POINT ANALYSIS",
+      "label": "PAIN POINT ANALYSIS",
+      "description": "Investigate barriers, frequency and impact to guide improvement.",
+      "evidence": "Illustrative scores are not validated measurements; use evidenced impacts and review scope."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "ACCESSIBILITY NEEDS ANALYSIS",
+      "label": "ACCESSIBILITY NEEDS ANALYSIS",
+      "description": "Identify relevant functional needs and potential barriers in context.",
+      "evidence": "Do not infer diagnoses or assign needs to individuals; review proposed mitigations."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "CUSTOMER KNOWLEDGE GRAPH",
+      "label": "CUSTOMER KNOWLEDGE GRAPH",
+      "description": "Organise non-identifying concepts and authorised relationships.",
+      "evidence": "Avoid persistent individual profiles, inferred sensitive traits and identifying joins."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "TRAINING DATA OPPORTUNITIES",
+      "label": "TRAINING DATA OPPORTUNITIES",
+      "description": "Consider whether non-identifying research knowledge could support retrieval or training.",
+      "evidence": "Illustrative structures are not consent, dataset approval or authorisation to train."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "CUSTOMER INSIGHT EXTRACTION",
+      "label": "CUSTOMER INSIGHT EXTRACTION",
+      "description": "Structure evidence-backed insights, limits and suggested actions.",
+      "evidence": "Keep observations, confidence, hypotheses and actions distinct."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "VOICE OF THE CUSTOMER DATASET",
+      "label": "VOICE OF THE CUSTOMER DATASET",
+      "description": "Consider safe aggregate records of reported challenges and desired outcomes.",
+      "evidence": "Do not disclose participant records, infer identities or present synthetic text as testimony."
+    },
+    {
+      "group": "Conditional research synthesis and illustrative data structures",
+      "path": "CUSTOMER RESEARCH FRAMEWORK.md",
+      "heading": "CUSTOMER MATURITY MODEL",
+      "label": "CUSTOMER MATURITY MODEL",
+      "description": "Investigate evidence of how an organisation understands and acts on customer needs.",
+      "evidence": "Illustrative proposal only; do not invent maturity scores or substitute for the owning maturity model."
+    }
+  ],
+  "source_sha256": {
+    "AGENTS.md": "52bf8a0ad2375fde1f0f150b533ded1fd7bac85ad06ee3e30ea77e18fb730316",
+    "Assistive_Technology_Data_Flows_Risks_and_Review.md": "74d70baca70cbd07c307475ba15fee36fe772c6bd70050c6f76bdc4be5d79592",
+    "CUSTOMER RESEARCH FRAMEWORK.md": "516fe9e52e53d1adc4e73eb2e93edee3814335fa718d107e7a52297d9915184e",
+    "Ethical and Inclusive Use of Data Relating to Disabled People.md": "ef90cdfd9f1747ee0f4956c56817bc88e77083f5fd9f6ae312be43712281a9e5",
+    "Nothing_About_Us_Without_Us.md": "dffe920183b976178f2deb04f2b566dc26b995224b454708158076d139a0cd25"
+  }
+}

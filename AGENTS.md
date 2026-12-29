@@ -1,5 +1,7 @@
 # AGENTS.md — Operating guidance for agents
 
+Use the [human-readable data ethics practice catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance, referral routes and conditional research activities. It is review-only navigation, not independent evidence or authority to handle data. Follow the source safeguards and actual human decision authority.
+
 ## Purpose, audience, and scope
 
 This file guides human and automated agents working with this repository and its guidance. It serves two related but distinct purposes:
